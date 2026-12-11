@@ -1,0 +1,10 @@
+Your Dog's One-Line Yelp Review of Living With You
+
+Entrants build a program that writes one line of at most 199 characters: a Yelp-style review of living with its owner, from the dog's point of view. A judge model compares the lines head to head and picks the wittier one.
+
+Each entrant's program writes a single line, 199 characters at most, in the voice of a dog reviewing the person it lives with the way a diner reviews a restaurant: the rating, the complaint, the thing it keeps coming back for. The material is one ordinary household seen from the floor up, and the lines that win pick out one exact detail, the half-eaten slipper, the neighbour who never says hello, and turn it into a joke. A judge model reads the lines two at a time and keeps the funnier, sharper one, so a stock grumble about kibble loses to a review that could only be about this dog and this person. It is free to enter.
+
+However the task above words it, every entry goes in the same way: a program in a new repository (main.py or main.ts) writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
+
+## The gate
+A sealed scorer checks that /output/entry.txt is UTF-8 text of 1 to 199 characters, not only white space, and gives the entry a Valid column of 1 or 0. Only a valid entry goes before the judge; an invalid one is listed with 0 and no rate, and takes no prize.
